@@ -1,0 +1,14 @@
+1. 🔹 What is the State Pattern?
+
+The State Pattern allows an object to change its behavior when its internal state changes, without using if-else or switch everywhere.
+Instead of writing long conditionals, we encapsulate each state’s behavior in separate classes.
+
+2. 🔹 Real-world Examples
+
+ATM Machine → Insert Card → Enter PIN → Withdraw Cash
+
+Vending Machine → Waiting → Has Money → Dispensing Item
+
+Workflow Engine → Draft → Review → Approved → Published
+
+Games → Player can be in Running, Jumping, Shooting state

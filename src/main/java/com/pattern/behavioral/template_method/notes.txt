@@ -1,0 +1,27 @@
+✅ Definition
+
+The Template Method Pattern defines the skeleton (template) of an algorithm in a superclass, but lets subclasses override specific steps of the algorithm without changing its structure.
+
+🔑 Key Points
+
+Abstract Class contains the template method (final – cannot be overridden).
+
+The template method defines the algorithm steps.
+
+Some steps are implemented in the abstract class (common behavior).
+
+Some steps are abstract, so subclasses decide how to implement them.
+
+🎯 Real-World Examples
+
+JDBC:
+
+The execute() method of Statement defines the process, but the way SQL query is executed differs (select/update).
+
+Spring Framework:
+
+JdbcTemplate → defines steps for DB interaction. You just provide query and row mapping.
+
+Online Payment System:
+
+Steps like authentication, payment processing, sending receipt remain the same, but payment gateway (PayPal, Stripe, Razorpay) differs.

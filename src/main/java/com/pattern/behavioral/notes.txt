@@ -1,0 +1,23 @@
+🔑 Most Important Behavioral Patterns (Interview Focus)
+
+Here’s a shortlist of must-know patterns (commonly asked in interviews & real-world use cases):
+
+Strategy Pattern ✅ (very important, used in payment systems, sorting, etc.)
+
+Observer Pattern ✅ (used in event-driven systems, pub-sub, UI frameworks)
+
+Template Method Pattern ✅ (common in frameworks like Spring & JDBC)
+
+Command Pattern ✅ (used in undo/redo, queue processing, remote controls)
+
+Chain of Responsibility ✅ (used in logging, filters, exception handling)
+
+State Pattern ✅ (used in workflow engines, vending machines, game states)
+
+Iterator Pattern ✅ (used in Java Collections API)
+
+Mediator Pattern (used in chat apps, UI dialogs coordination)
+
+Memento Pattern (used for undo/rollback feature)
+
+Visitor Pattern (important but advanced; used in compilers, AST traversal)

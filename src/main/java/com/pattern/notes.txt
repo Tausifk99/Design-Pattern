@@ -1,0 +1,49 @@
+✅ Creational (How objects are created)
+
+Singleton (one instance only)
+
+Factory Method (choose implementation at runtime)
+
+Abstract Factory (factory of factories)
+
+Builder (step-by-step object creation)
+
+Prototype (clone existing objects)
+
+✅ Structural (How classes/objects are structured)
+
+Adapter (bridge between incompatible interfaces)
+
+Decorator (add new behavior without modifying existing class)
+
+Facade (simple interface to a complex system)
+
+Proxy (control access to an object)
+
+Composite (tree structure for part-whole hierarchy)
+
+Bridge (separate abstraction from implementation)
+
+Flyweight (share objects to save memory)
+
+✅ Behavioral (How objects communicate)
+
+Observer (one-to-many notification)
+
+Strategy (choose algorithm at runtime)
+
+Command (encapsulate request as object)
+
+Template Method (define skeleton, let subclasses implement details)
+
+Iterator (sequential access without exposing internal details)
+
+State (change behavior when state changes)
+
+Chain of Responsibility (pass request along chain until handled)
+
+Mediator (central communication hub)
+
+Memento (capture and restore object state)
+
+Visitor (add operations without changing classes)

@@ -1,0 +1,29 @@
+📌 Chain of Responsibility Pattern
+✅ Definition
+
+The Chain of Responsibility Pattern allows multiple objects to handle a request without the sender knowing who will handle it.
+The request is passed along a chain of handlers, and each handler decides:
+
+either to process it
+
+or pass it to the next handler
+
+🔑 Key Points
+
+Decouples sender and receiver → client does not know who will handle request.
+
+Multiple handlers form a chain.
+
+Each handler has reference to the next handler.
+
+Request flows until it is handled (or reaches end of chain).
+
+🎯 Real-World Examples
+
+Servlet Filters in Java EE / Spring → Request passes through multiple filters (logging, auth, compression).
+
+Logging Frameworks → INFO, DEBUG, ERROR logs flow through different handlers.
+
+ATM Withdrawal → Request for withdrawal flows through chains (2000 note handler → 500 note handler → 100 note handler).
+
+Technical Support → Customer issue passes from Level 1 support → Level 2 → Level 3.
